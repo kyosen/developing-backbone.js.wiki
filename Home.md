@@ -6,6 +6,11 @@
   * http://www.oreilly.co.jp/books/9784873116587/
   * http://www.amazon.co.jp/dp/4873116589/
 
+### 参考資料
+
+* 原書全文: http://addyosmani.github.io/backbone-fundamentals/
+* Backbone.js入門 - ドットインストール: http://dotinstall.com/lessons/basic_backbonejs
+ 
 ### 議事録
 
 * [テンプレート](wiki/template)
