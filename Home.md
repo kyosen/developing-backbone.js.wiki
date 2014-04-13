@@ -9,8 +9,15 @@
 ### 参考資料
 
 * 原書全文: http://addyosmani.github.io/backbone-fundamentals/
-* Backbone.js入門 - ドットインストール: http://dotinstall.com/lessons/basic_backbonejs
- 
+* ドットインストール: http://dotinstall.com/
+  * [Backbone.js入門](http://dotinstall.com/lessons/basic_backbonejs)
+  * [Underscore.js入門](http://dotinstall.com/lessons/basic_underscorejs)
+  * [JavaScript入門](http://dotinstall.com/lessons/basic_javascript_v2)
+  * [jQuery入門](http://dotinstall.com/lessons/basic_jquery_v2)
+* Codecademy: http://www.codecademy.com/
+  * [JavaScript](http://www.codecademy.com/ja/tracks/javascript)
+  * [jQuery](http://www.codecademy.com/ja/tracks/jquery)
+
 ### 議事録
 
 * [[テンプレート|template]]
