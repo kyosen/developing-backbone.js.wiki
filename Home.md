@@ -41,13 +41,14 @@
 * [[2014/11/08(土)|20141108]]
   * 8章 モジュール形式の開発
   * 9章 チュートリアル3 - RequireJSを使ったモジュール形式のアプリケーション
+* [[2014/12/21(日)|20141221]]
+  * 13章 Jasmine
+  * 14章 QUnit
+  * 15章 SinonJS
 * 2014/xx/xx
   * 6章 拡張機能
   * 10章 ページ単位での表示
   * 11章 Backbone BoilerplateとGrunt-BBB
   * 12章 Backbone.jsとjQuery Mobile
-  * 13章 Jasmine
-  * 14章 QUnit
-  * 15章 SinonJS
   * 16章 おわりに
   * 付録B 追加資料
