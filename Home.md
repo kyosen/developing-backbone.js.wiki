@@ -45,7 +45,11 @@
   * 13章 Jasmine
   * 14章 QUnit
   * 15章 SinonJS
-* 2014/xx/xx
+* [[2015/01/25(日)|20150125]]
+  * 13章 Jasmine
+  * 14章 QUnit
+  * 15章 SinonJS
+* 2015/xx/xx
   * 6章 拡張機能
   * 10章 ページ単位での表示
   * 11章 Backbone BoilerplateとGrunt-BBB
