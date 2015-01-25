@@ -1,18 +1,23 @@
 ## 次の勉強会のテーマ候補
+
 * テスト自動化
-  * システムテスト自動化 標準ガイド　[http://www.amazon.co.jp/dp/4798139211]
+  * システムテスト自動化 標準ガイド ( http://www.amazon.co.jp/dp/4798139211 )
 * 競技プログラミング
-  * プログラミングコンテスト攻略のためのアルゴリズムとデータ構造 [http://www.amazon.co.jp/dp/4839952957]
+  * プログラミングコンテスト攻略のためのアルゴリズムとデータ構造 ( http://www.amazon.co.jp/dp/4839952957 )
 * BigData / 分散処理
   * Apache Storm
   * Apache Spark
-
-*　プログラミング言語
-  * Modern C++
-  * Scala
-
 *　リアクティブプログラミング
-
+*　プログラミング言語
+  * C++
+    * Effective Modern C++（英語） ( http://www.amazon.co.jp/dp/1491903996 )
+  * Scala
+    * Learning Scala（英語） ( http://www.amazon.co.jp/dp/B00QW1RQ94 )
+  * Ruby
+    * パーフェクトRuby ( http://www.amazon.co.jp/dp/4774158798 )
+    * パーフェクトRuby on Rails ( http://www.amazon.co.jp/dp/4774165166 )
+    * Effective Ruby ( http://www.amazon.co.jp/dp/4798139823 )
+    * Rubyのしくみ ( http://www.amazon.co.jp/dp/4274050653 )
 
 ## 2014年度勉強会のテーマ候補
 
