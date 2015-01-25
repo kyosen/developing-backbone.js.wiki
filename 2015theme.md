@@ -7,8 +7,8 @@
 * BigData / 分散処理
   * Apache Storm
   * Apache Spark
-*　リアクティブプログラミング
-*　プログラミング言語
+* リアクティブプログラミング
+* プログラミング言語
   * C++
     * Effective Modern C++（英語） ( http://www.amazon.co.jp/dp/1491903996 )
   * Scala
