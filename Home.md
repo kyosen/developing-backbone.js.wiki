@@ -58,3 +58,5 @@
   * 12章 Backbone.jsとjQuery Mobile
   * 16章 おわりに
   * 付録B 追加資料
+
+* [2015年度テーマ候補](wiki/2015theme)
