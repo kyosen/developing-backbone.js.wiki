@@ -1,0 +1,37 @@
+## 次の勉強会のテーマ候補
+
+
+
+## 2014年度勉強会のテーマ候補
+
+* 機械学習系
+  * パターン認識と機械学習
+  * フリーソフトでつくる音声認識システム - パターン認識・機械学習の初歩から対話システムまで
+  * 集合知プログラミング ( http://www.amazon.co.jp/dp/4873113644 )
+  * Pythonによるデータ分析入門 ( http://www.amazon.co.jp/dp/4873116554 )
+  * Jubatus : オンライン機械学習向け分散処理フレームワーク（書籍ではないが）
+  * 海外の機械学習の講座( https://www.coursera.org/course/ml )
+* その他
+  * JavaScript のフレームワーク
+    * Backbone.js ( http://www.amazon.co.jp/dp/4899773501/ , http://www.amazon.co.jp/dp/4873116589/ )
+    * AngularJS in Action ( http://www.amazon.co.jp/dp/1617291331/ )
+    * インタラクティブ・データビジュアライゼーション ―D3.jsによるデータの可視化 ( http://www.amazon.co.jp/dp/4873116465/ )
+  * システムアーキテクチャ構築の原理 ( http://www.amazon.co.jp/dp/4798116424/ )
+  * ドットインストールで学ぶ ( http://dotinstall.com/ ) 
+  * Raspberry Piをはじめよう ( http://www.amazon.co.jp/gp/product/toc/4873116376/ )
+  * GitHubを使った開発ワークフロー（Branch, Issue, Pull Requestの使い方） ( http://www.amazon.co.jp/dp/477416366X/ )
+* 最終決定
+  * UI/UX
+  * 関数型（パターン）(3)
+  * NoSQL
+  * Java8 (2)
+  * C++11
+  * Go (1)
+  * Python (2)
+  * 集合知プログラミング (1)
+  * R
+  * 統計
+  * 自動化 (2)
+  * DSL (3)
+  * JavaScript フレームワーク (4) ⇒ 決定
+    * Backbone.jsアプリケーション開発ガイド ( http://www.amazon.co.jp/dp/4873116589 )
