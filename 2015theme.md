@@ -3,6 +3,15 @@
   * システムテスト自動化 標準ガイド　[http://www.amazon.co.jp/dp/4798139211]
 * 競技プログラミング
   * プログラミングコンテスト攻略のためのアルゴリズムとデータ構造 [http://www.amazon.co.jp/dp/4839952957]
+* BigData / 分散処理
+  * Apache Storm
+  * Apache Spark
+
+*　プログラミング言語
+  * Modern C++
+  * Scala
+
+
 
 
 ## 2014年度勉強会のテーマ候補
