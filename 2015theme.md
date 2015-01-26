@@ -8,6 +8,11 @@
   * Apache Storm
   * Apache Spark
 * リアクティブプログラミング
+  * Reactive Design Patterns（英語・MEAP） [[Manning](http://manning.com/kuhn/)]
+  * Functional Reactive Programming（英語・MEAP） [[Manning](http://www.manning.com/blackheath/)]
+  * Functional and Reactive Domain Modeling（英語・MEAP） [[Manning](http://www.manning.com/ghosh2/)]
+* Web API
+  * Web API: The Good Parts [[Amazon](http://www.amazon.co.jp/dp/4873116864)]
 * プログラミング言語
   * C++
     * Effective Modern C++（英語） [[Amazon](http://www.amazon.co.jp/dp/1491903996)]
@@ -18,6 +23,8 @@
     * パーフェクトRuby on Rails [[Amazon](http://www.amazon.co.jp/dp/4774165166)]
     * Effective Ruby [[Amazon](http://www.amazon.co.jp/dp/4798139823)]
     * Rubyのしくみ [[Amazon](http://www.amazon.co.jp/dp/4274050653)]
+  * JavaScript
+    * AngularJSリファレンス [[Amazon](http://www.amazon.co.jp/dp/4844336681)]
 
 ## 2014年度勉強会のテーマ候補
 
