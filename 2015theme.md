@@ -21,7 +21,7 @@
   * C++
     * Effective Modern C++（英語） [[Amazon](http://www.amazon.co.jp/dp/1491903996)]
   * Scala
-    * Learning Scala（英語） [[Amazon](http://www.amazon.co.jp/dp/B00QW1RQ94)]
+    * Learning Scala（英語） [[Amazon](http://www.amazon.co.jp/dp/1449367933)]
   * Ruby
     * パーフェクトRuby [[Amazon](http://www.amazon.co.jp/dp/4774158798)]
     * パーフェクトRuby on Rails [[Amazon](http://www.amazon.co.jp/dp/4774165166)]
