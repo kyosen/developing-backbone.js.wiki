@@ -12,8 +12,8 @@
   * Functional Reactive Programming（英語・MEAP） [[Manning](http://www.manning.com/blackheath/)]
   * Functional and Reactive Domain Modeling（英語・MEAP） [[Manning](http://www.manning.com/ghosh2/)]
 * Web API
-  * WebRTC
   * Amazon SNS (Simple Notification Service)
+  * WebRTC ブラウザベースのP2P技術 [[Amazon](http://www.amazon.co.jp/dp/4897979587)]
   * Web API: The Good Parts [[Amazon](http://www.amazon.co.jp/dp/4873116864)]
 * 計算理論
   * アンダースタンディング コンピュテーション―単純な機械から不可能なプログラムまで [[Amazon](http://www.amazon.co.jp/dp/487311697X)]
