@@ -34,11 +34,12 @@
 * AI/機械学習
   * 入門 自然言語処理(Python) [[Amazon](http://www.amazon.co.jp/dp/4873114705)]
   * ディープラーニング-まだ適当な書籍がない-ディープラーニング、ビッグデータ、機械学習　　あるいはその心理学 [[Amazon](http://www.amazon.co.jp/dp/4788514222)]
-* モデル検査
+* モデル検査 (＋α)
   * モデル検査 初級編―基礎から実践まで4日で学べる (CVS教程) [[Amazon](http://www.amazon.co.jp/dp/4764955059)]
   * モデル検査 上級編―実践のための三つの技法 (CVS教程) [[Amazon](http://www.amazon.co.jp/dp/4764955067)]
   * SPINモデル検査―検証モデリング技法 [[Amazon](http://www.amazon.co.jp/dp/4764903539)]
   * Concurrency: State Models & Java Programs　[[Amazon](http://www.amazon.co.jp/dp/0471987107)]
+    * サポートページ: http://www.doc.ic.ac.uk/~jnm/book/
  
 ## 2014年度勉強会のテーマ候補
 
