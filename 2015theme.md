@@ -5,20 +5,7 @@
 * 競技プログラミング (5)
   * プログラミングコンテスト攻略のためのアルゴリズムとデータ構造 [[Amazon](http://www.amazon.co.jp/dp/4839952957)]
 * JavaScript (4)
-  * AngularJSリファレンス [[Amazon](http://www.amazon.co.jp/dp/4844336681)]
-  * JavaScript Patterns [[Amazon](http://www.amazon.co.jp/dp/0596806752)]
-  * Pro JavaScript Design Patterns: The Essentials of Object-Oriented JavaScript Programming [[Amazon](http://www.amazon.co.jp/dp/159059908X)]
   * JavaScript Ninjaの極意 ライブラリ開発のための知識とコーディング [[Amazon](http://www.amazon.co.jp/dp/4798128457/)]
-* リアクティブプログラミング (3)
-  * Reactive Design Patterns（英語・MEAP） [[Manning](http://manning.com/kuhn/)]
-  * Functional Reactive Programming（英語・MEAP） [[Manning](http://www.manning.com/blackheath/)]
-  * Functional and Reactive Domain Modeling（英語・MEAP） [[Manning](http://www.manning.com/ghosh2/)]
-* Ruby (3)
-  * パーフェクトRuby [[Amazon](http://www.amazon.co.jp/dp/4774158798)]
-  * パーフェクトRuby on Rails [[Amazon](http://www.amazon.co.jp/dp/4774165166)]
-  * Effective Ruby [[Amazon](http://www.amazon.co.jp/dp/4798139823)]
-  * Rubyのしくみ [[Amazon](http://www.amazon.co.jp/dp/4274050653)]
-* NoSQL (3)
 
 ### 候補
 
