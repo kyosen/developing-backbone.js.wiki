@@ -43,7 +43,8 @@
   * Concurrency: State Models & Java Programs　[[Amazon](http://www.amazon.co.jp/dp/0471987107)]
     * モデル検査＋並行プログラミング
     * サポートページ: http://www.doc.ic.ac.uk/~jnm/book/
- 
+* NoSQL 
+
 ## 2014年度勉強会のテーマ候補
 
 * 機械学習系
