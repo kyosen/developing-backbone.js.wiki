@@ -8,6 +8,7 @@
   * AngularJSリファレンス [[Amazon](http://www.amazon.co.jp/dp/4844336681)]
   * JavaScript Patterns [[Amazon](http://www.amazon.co.jp/dp/0596806752)]
   * Pro JavaScript Design Patterns: The Essentials of Object-Oriented JavaScript Programming [[Amazon](http://www.amazon.co.jp/dp/159059908X)]
+  * JavaScript Ninjaの極意 ライブラリ開発のための知識とコーディング [[Amazon](http://www.amazon.co.jp/dp/4798128457/)]
 * リアクティブプログラミング (3)
   * Reactive Design Patterns（英語・MEAP） [[Manning](http://manning.com/kuhn/)]
   * Functional Reactive Programming（英語・MEAP） [[Manning](http://www.manning.com/blackheath/)]
